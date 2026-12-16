@@ -130,7 +130,7 @@ decline and does not consume a nonce.
 Requirements: Node.js 20+ (tested on `v22.22.0`) and npm.
 
 ```bash
-git clone git@github.com:Chidubemkingsley/-Runway.git
+git clone https://github.com/Chidubemkingsley/-Runway.git
 cd ./-Runway
 npm ci
 
