@@ -203,6 +203,8 @@ warmup/                     completed warmup evidence and starter-kit source
 
 ## Evidence
 
+- [`SUBMISSION_PROOF.md`](SUBMISSION_PROOF.md) — Account B control and boundary
+  transaction hashes for the challenge form
 - `evidence/snapshot-before.json` — account/quota state before the suite
 - `evidence/snapshot-after.json` — account/quota state after the suite
 - `evidence/boundary-suite.json` — classifications, checks, and invariants
