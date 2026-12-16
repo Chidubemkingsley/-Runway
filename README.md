@@ -39,6 +39,15 @@ while holding zero quota. Both were included as failed transactions, and both
 charged the sender, not the sponsor. Account A's and B's quotas were unchanged
 by the declines.
 
+**Which sponsor holds the quotas?** The assigned A/B/C per-account budgets
+(`0.02 / 0.01 / 0`) live in `ChallengeSponsor` at
+`0xfa219F1493D5ee63cEbC266327E40F0A299D431B`. The guide’s resources table lists
+`0x78e4F60a08118F57b63f063bAC296cC38a4adA66` as the “core challenge sponsor”;
+on-chain that is the `TargetedSponsor` shared pool. Runway monitors both, but
+the quota-boundary evidence uses the per-account `ChallengeSponsor`, because
+that is where the assigned A/B/C quotas are held. The warmup used
+`FaucetSponsor` at `0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356`.
+
 Reproduce all of it without spending quota:
 
 ```bash

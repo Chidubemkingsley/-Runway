@@ -24,6 +24,13 @@ JSON files in [`../evidence/`](../evidence/).
 ChallengeSponsor policy at suite time: selector `0xa444f5e9`, max gas
 `300,000`, max gas price `20 gwei`, paused `false`.
 
+**Why this sponsor?** The assigned A/B/C quotas are held by `ChallengeSponsor`
+(`A 0.02`, `B 0.01`, `C 0`). The guide’s resources table labels
+`TargetedSponsor` at `0x78e4F60a08118F57b63f063bAC296cC38a4adA66` as the “core
+challenge sponsor”; it is the shared base-round pool and does not hold the
+per-account A/B/C budgets. The boundary suite therefore exercises
+`ChallengeSponsor`, where the assigned quotas and the control transaction live.
+
 ---
 
 ## Initial and final snapshots

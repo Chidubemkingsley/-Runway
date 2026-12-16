@@ -72,6 +72,13 @@ difference.
 
 Explorer: <https://atlantic.pharosscan.xyz>
 
+All four cases use `ChallengeSponsor` at
+`0xfa219F1493D5ee63cEbC266327E40F0A299D431B`, which holds the assigned A/B/C
+per-account quotas (`0.02 / 0.01 / 0`). The guide’s resources table labels
+`TargetedSponsor` at `0x78e4F60a08118F57b63f063bAC296cC38a4adA66` as the “core
+challenge sponsor”; on-chain that is the shared base-round pool. The B control
+and boundary cases are on the per-account quota contract.
+
 Initial and final snapshots, full receipts, preflight logs, and the invariant
 report are in `evidence/`. Summary: `docs/EVIDENCE.md`. Fee model:
 `docs/FEE-ATTRIBUTION.md`. Protocol notes: `docs/PROTOCOL.md`.
