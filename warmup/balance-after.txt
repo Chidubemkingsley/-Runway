@@ -1,0 +1,34 @@
+Balance AFTER sponsored transactions
+====================================
+
+Captured at block: 34496513
+Network:           Pharos Atlantic Testnet (chain ID 688689)
+
+Account A: 0xAE78Ae7770437Fc890396C6883C1d85d3EdB8AE7
+  balance_wei:  69947930000000000
+  balance_PHRS: 0.06994793
+
+Account B: 0x8dc7557d044A94c75Fa1Bc1d9216494E56902375
+  balance_wei:  69979000000000000
+  balance_PHRS: 0.069979
+
+Account C: 0x5B26BD0FFe9674E6434B97aC7361E41Ab2a6f633
+  balance_wei:  69979000000000000
+  balance_PHRS: 0.069979
+
+Account A summary:
+  before:       0.069979 PHRS
+  after:        0.06994793 PHRS
+  difference:  -0.00003107 PHRS
+  explanation: The two approved sponsored transactions cost Account A nothing.
+               The included failed request (sponsor decline) cost Account A
+               0.00003107 PHRS, paid by the sender.
+
+FaucetSponsor allowance for Account A:
+  remaining_wei:  8406680000000000
+  remaining_PHRS: 0.00840668
+  period_id:      20799
+
+FaucetSponsor locked balance in SponsorRegistry:
+  locked_wei:  999960559773000000000
+  locked_PHRS: 999.960559773

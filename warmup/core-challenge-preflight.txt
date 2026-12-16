@@ -1,0 +1,28 @@
+Core Challenge Readiness — Read-Only Preflight
+==============================================
+
+Checked at block: 34497236
+Network:          Pharos Atlantic Testnet (688689)
+ChallengeSponsor: 0xfa219F1493D5ee63cEbC266327E40F0A299D431B
+Status:           not paused
+Allowed target:   0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983 (ReferenceApp)
+Allowed selector: 0xa444f5e9
+Max gas/tx:       300,000
+Vault locked:     409.994382192 PROS
+Max gas price:    20 gwei
+
+Account budgets:
+  A  0xAE78Ae7770437Fc890396C6883C1d85d3EdB8AE7
+     granted: true, remaining: 0.02 PROS, revert calls affordable: 13
+
+  B  0x8dc7557d044A94c75Fa1Bc1d9216494E56902375
+     granted: true, remaining: 0.01 PROS, revert calls affordable: 6
+
+  C  0x5B26BD0FFe9674E6434B97aC7361E41Ab2a6f633
+     granted: false, remaining: 0.0 PROS
+
+Notes:
+  - A is the experiments/probe account.
+  - B must stay clean for the mandatory successful control transaction.
+  - C has no ChallengeSponsor budget, so it is the rejection/spoofing account.
+  - No ChallengeSponsor transaction has been sent yet; warmup used FaucetSponsor only.

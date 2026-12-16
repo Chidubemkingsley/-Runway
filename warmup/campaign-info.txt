@@ -1,0 +1,23 @@
+Pharos Atlantic Campaign — Team Record
+======================================
+
+Team:                 Team Awesome
+Network:              Pharos Atlantic Testnet
+Chain ID:             688689
+Gas token:            PHRS
+Technical baseline:   v18.0
+Campaign dates:       2026-12-07 to 2026-12-17
+Reward pool:          1,500 PROS across the top five submissions
+
+Registration form:
+  https://forms.gle/7hU3vY5B9r3NMEKi7
+
+Submission form:
+  https://forms.gle/MZh3wVj4VYKg8qb36
+
+Status confirmed by account owner on 2026-12-12:
+  [x] Pharos Atlantic Testnet added to MetaMask
+  [x] Registered on the challenge form as Team Awesome
+
+Warmup transactions were executed on 2026-12-12 UTC, within the campaign window.
+See successful-transaction.txt, rejected-transaction.txt, and balance-after.txt.

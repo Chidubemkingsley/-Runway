@@ -1,0 +1,24 @@
+Pharos Atlantic Testnet — activation status
+Checked (UTC): 2026-12-12T13:34:01Z
+Chain ID: 688689
+Block: 34495610
+
+Account A: 0xAE78Ae7770437Fc890396C6883C1d85d3EdB8AE7
+  nonce: 1
+  code: 0x
+  balance: 0.069979000000000000 PHRS
+  status: ACTIVATED (account exists on-chain)
+
+Account B: 0x8dc7557d044A94c75Fa1Bc1d9216494E56902375
+  nonce: 1
+  code: 0x
+  balance: 0.069979000000000000 PHRS
+  status: ACTIVATED (account exists on-chain)
+
+Account C: 0x5B26BD0FFe9674E6434B97aC7361E41Ab2a6f633
+  nonce: 1
+  code: 0x
+  balance: 0.069979000000000000 PHRS
+  status: ACTIVATED (account exists on-chain)
+
+Activation does not require a separate call here: all three accounts already exist on-chain.

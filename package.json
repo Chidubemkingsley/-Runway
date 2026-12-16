@@ -1,0 +1,31 @@
+{
+  "name": "runway-pharos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Preflight, send, and audit Pharos type 0x53 sponsored transactions without burning sponsor quota.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "runway": "./bin/runway.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "selfcheck": "node bin/runway.mjs selfcheck",
+    "doctor": "node bin/runway.mjs doctor",
+    "preflight": "node bin/runway.mjs plan",
+    "send": "node bin/runway.mjs send",
+    "inspect": "node bin/runway.mjs inspect",
+    "monitor": "node bin/runway.mjs monitor",
+    "verify": "node scripts/verify-boundaries.mjs",
+    "verify:preview": "node scripts/verify-boundaries.mjs --preview",
+    "verify:broadcast": "node scripts/verify-boundaries.mjs --broadcast",
+    "verify:fresh": "node scripts/verify-boundaries.mjs --broadcast --fresh",
+    "scan:secrets": "node scripts/scan-secrets.mjs"
+  },
+  "dependencies": {
+    "ethers": "6.17.0"
+  },
+  "license": "Apache-2.0"
+}

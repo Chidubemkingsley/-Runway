@@ -1,0 +1,18 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+
+# Dependencies and generated build output
+node_modules/
+coverage/
+dist/
+
+# Local logs and scratch files
+*.log
+.DS_Store
+*.swp
+*~

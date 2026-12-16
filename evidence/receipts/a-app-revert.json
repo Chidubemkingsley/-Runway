@@ -1,0 +1,187 @@
+{
+  "case": "a-app-revert",
+  "label": "A approved application revert: run(0) -> ZeroInput(), sponsor pays",
+  "txHash": "0x59d2581a7160416f3d78a24f4607cec7053c6ed5ab202871914772ed34240458",
+  "explorerUrl": "https://atlantic.pharosscan.xyz/tx/0x59d2581a7160416f3d78a24f4607cec7053c6ed5ab202871914772ed34240458",
+  "preflight": {
+    "label": "A approved application revert: run(0) -> ZeroInput(), sponsor pays",
+    "risk": "BLOCK",
+    "safeToSend": false,
+    "sponsorDecision": "Approved",
+    "sponsorApproved": true,
+    "targetWouldRevert": true,
+    "targetRevert": "ZeroInput",
+    "gasLimit": "150000",
+    "gasSource": "explicit",
+    "maxFeeGwei": "1.0",
+    "reservePhrs": "0.00015",
+    "remainingPhrs": "0.02",
+    "runwayCalls": "133",
+    "blockers": [
+      "TARGET_REVERT"
+    ],
+    "warnings": [
+      "GAS_PRICE_ORACLE_HIGH",
+      "SPONSORED_SIMULATION_FAILED"
+    ]
+  },
+  "inspection": {
+    "found": true,
+    "txHash": "0x59d2581a7160416f3d78a24f4607cec7053c6ed5ab202871914772ed34240458",
+    "blockNumber": "34499612",
+    "blockHash": "0x81f56d4b21966cc7add6b16a1362e3078b77a93b48a04ce55f484e0b50fb8f0f",
+    "transactionIndex": 0,
+    "type": "0x53",
+    "status": 0,
+    "statusLabel": "FAILED",
+    "sender": "0xAE78Ae7770437Fc890396C6883C1d85d3EdB8AE7",
+    "to": "0x8c8bd92385a2945b1c9dc3e6e33b4b24e09c0983",
+    "payer": "0xfa219f1493d5ee63cebc266327e40f0a299d431b",
+    "valueWei": "0",
+    "gasLimit": "150000",
+    "maxFeePerGas": "1000000000",
+    "gasUsed": "34233",
+    "effectiveGasPrice": "1000000000",
+    "feeWei": "34233000000000",
+    "feePhrs": "0.000034233",
+    "effectiveGasPriceGwei": "1.0",
+    "upfrontReserveWei": "150000000000000",
+    "upfrontReservePhrs": "0.00015",
+    "senderDeltaWei": "0",
+    "senderDeltaPhrs": "0.0",
+    "senderPaidFeeWei": "0",
+    "senderFeeMatch": false,
+    "sponsorApproved": true,
+    "feeBearer": "SPONSOR",
+    "sponsorDeltaMatch": true,
+    "classification": "APP_REVERT_SPONSOR_PAID",
+    "sponsorLogs": [
+      {
+        "kind": "CHALLENGE_QUOTA_RESERVED",
+        "payer": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+        "sender": "0xAE78Ae7770437Fc890396C6883C1d85d3EdB8AE7",
+        "nonce": "4",
+        "reservedWei": "150000000000000",
+        "remainingWei": "19850000000000000"
+      }
+    ],
+    "quotaBeforeWei": "20000000000000000",
+    "quotaAfterWei": "19850000000000000",
+    "quotaDeltaWei": "150000000000000",
+    "quotaMatchesReservation": true,
+    "value": "0",
+    "logs": [
+      {
+        "address": "0xfa219f1493d5ee63cebc266327e40f0a299d431b",
+        "blockHash": "0x81f56d4b21966cc7add6b16a1362e3078b77a93b48a04ce55f484e0b50fb8f0f",
+        "blockNumber": "0x20e6c1c",
+        "blockTimestamp": "0x6b1d5ea3",
+        "data": "0x0000000000000000000000000000000000000000000000000000886c98b760000000000000000000000000000000000000000000000000000046857846caa000",
+        "logIndex": "0x0",
+        "removed": false,
+        "topics": [
+          "0x4efe7c07b1c032b2c32c584cfba83ea44201aebdfc312825258a9961cceba599",
+          "0x000000000000000000000000ae78ae7770437fc890396c6883c1d85d3edb8ae7",
+          "0x0000000000000000000000000000000000000000000000000000000000000004"
+        ],
+        "transactionHash": "0x59d2581a7160416f3d78a24f4607cec7053c6ed5ab202871914772ed34240458",
+        "transactionIndex": "0x0"
+      }
+    ],
+    "explorerUrl": "https://atlantic.pharosscan.xyz/tx/0x59d2581a7160416f3d78a24f4607cec7053c6ed5ab202871914772ed34240458",
+    "note": "The sponsor approved (quota was reserved) and the target reverted. The sponsor paid the gas; the sender paid only value (zero here).",
+    "deltaSource": "pre-post-snapshot",
+    "receipt": {
+      "blockHash": "0x81f56d4b21966cc7add6b16a1362e3078b77a93b48a04ce55f484e0b50fb8f0f",
+      "blockNumber": "0x20e6c1c",
+      "contractAddress": null,
+      "cumulativeGasUsed": "0x85b9",
+      "effectiveGasPrice": "0x3b9aca00",
+      "from": "0xae78ae7770437fc890396c6883c1d85d3edb8ae7",
+      "gasUsed": "0x85b9",
+      "logs": [
+        {
+          "address": "0xfa219f1493d5ee63cebc266327e40f0a299d431b",
+          "blockHash": "0x81f56d4b21966cc7add6b16a1362e3078b77a93b48a04ce55f484e0b50fb8f0f",
+          "blockNumber": "0x20e6c1c",
+          "blockTimestamp": "0x6b1d5ea3",
+          "data": "0x0000000000000000000000000000000000000000000000000000886c98b760000000000000000000000000000000000000000000000000000046857846caa000",
+          "logIndex": "0x0",
+          "removed": false,
+          "topics": [
+            "0x4efe7c07b1c032b2c32c584cfba83ea44201aebdfc312825258a9961cceba599",
+            "0x000000000000000000000000ae78ae7770437fc890396c6883c1d85d3edb8ae7",
+            "0x0000000000000000000000000000000000000000000000000000000000000004"
+          ],
+          "transactionHash": "0x59d2581a7160416f3d78a24f4607cec7053c6ed5ab202871914772ed34240458",
+          "transactionIndex": "0x0"
+        }
+      ],
+      "logsBloom": "0x00000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000002000000000000000000000000000008000000000000000000000000000000000000000000000000000080000000000000000000000000000000000000000000000000000004000000000000000000000000000000600000000000000000000000000000000000002000000000000000000000000000000100000000000000000000008000000000000000000000000000000000000040000000000000000000000000000000000000000000000000",
+      "payer": "0xfa219f1493d5ee63cebc266327e40f0a299d431b",
+      "status": "0x0",
+      "to": "0x8c8bd92385a2945b1c9dc3e6e33b4b24e09c0983",
+      "transactionHash": "0x59d2581a7160416f3d78a24f4607cec7053c6ed5ab202871914772ed34240458",
+      "transactionIndex": "0x0",
+      "type": "0x53"
+    },
+    "transaction": {
+      "accessList": [],
+      "blockHash": "0x81f56d4b21966cc7add6b16a1362e3078b77a93b48a04ce55f484e0b50fb8f0f",
+      "blockNumber": "0x20e6c1c",
+      "blockTimestamp": "0x6b1d5ea3",
+      "chainId": "0xa8231",
+      "from": "0xae78ae7770437fc890396c6883c1d85d3edb8ae7",
+      "gas": "0x249f0",
+      "gasPrice": "0x3b9aca00",
+      "hash": "0x59d2581a7160416f3d78a24f4607cec7053c6ed5ab202871914772ed34240458",
+      "input": "0xa444f5e90000000000000000000000000000000000000000000000000000000000000000",
+      "maxFeePerGas": "0x3b9aca00",
+      "maxPriorityFeePerGas": "0x0",
+      "nonce": "0x4",
+      "payer": "0xfa219f1493d5ee63cebc266327e40f0a299d431b",
+      "payerData": "0x",
+      "r": "0x74950e731da91e5b963719e7fd7865dcb38275c48b24c4254ecfe6d94486b51d",
+      "s": "0x2ec128991966c998dbc96a8142099b4338d6e30bb65fee67508415b30d9a64ed",
+      "to": "0x8c8bd92385a2945b1c9dc3e6e33b4b24e09c0983",
+      "transactionIndex": "0x0",
+      "type": "0x53",
+      "v": "0x0",
+      "value": "0x0"
+    }
+  },
+  "receipt": {
+    "blockHash": "0x81f56d4b21966cc7add6b16a1362e3078b77a93b48a04ce55f484e0b50fb8f0f",
+    "blockNumber": "0x20e6c1c",
+    "contractAddress": null,
+    "cumulativeGasUsed": "0x85b9",
+    "effectiveGasPrice": "0x3b9aca00",
+    "from": "0xae78ae7770437fc890396c6883c1d85d3edb8ae7",
+    "gasUsed": "0x85b9",
+    "logs": [
+      {
+        "address": "0xfa219f1493d5ee63cebc266327e40f0a299d431b",
+        "blockHash": "0x81f56d4b21966cc7add6b16a1362e3078b77a93b48a04ce55f484e0b50fb8f0f",
+        "blockNumber": "0x20e6c1c",
+        "blockTimestamp": "0x6b1d5ea3",
+        "data": "0x0000000000000000000000000000000000000000000000000000886c98b760000000000000000000000000000000000000000000000000000046857846caa000",
+        "logIndex": "0x0",
+        "removed": false,
+        "topics": [
+          "0x4efe7c07b1c032b2c32c584cfba83ea44201aebdfc312825258a9961cceba599",
+          "0x000000000000000000000000ae78ae7770437fc890396c6883c1d85d3edb8ae7",
+          "0x0000000000000000000000000000000000000000000000000000000000000004"
+        ],
+        "transactionHash": "0x59d2581a7160416f3d78a24f4607cec7053c6ed5ab202871914772ed34240458",
+        "transactionIndex": "0x0"
+      }
+    ],
+    "logsBloom": "0x00000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000002000000000000000000000000000008000000000000000000000000000000000000000000000000000080000000000000000000000000000000000000000000000000000004000000000000000000000000000000600000000000000000000000000000000000002000000000000000000000000000000100000000000000000000008000000000000000000000000000000000000040000000000000000000000000000000000000000000000000",
+    "payer": "0xfa219f1493d5ee63cebc266327e40f0a299d431b",
+    "status": "0x0",
+    "to": "0x8c8bd92385a2945b1c9dc3e6e33b4b24e09c0983",
+    "transactionHash": "0x59d2581a7160416f3d78a24f4607cec7053c6ed5ab202871914772ed34240458",
+    "transactionIndex": "0x0",
+    "type": "0x53"
+  }
+}

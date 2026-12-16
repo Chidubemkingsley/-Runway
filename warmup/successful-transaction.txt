@@ -1,0 +1,46 @@
+Pharos Atlantic Testnet — successful sponsored transaction
+============================================================
+
+Network:            Pharos Atlantic Testnet
+Chain ID:           688689
+Explorer:           https://atlantic.pharosscan.xyz
+
+Transaction hash:   0xb481626fa015b98ea6767cb83c48b3d9d4f032ef41a34c8fd33a024979566f67
+Explorer URL:       https://atlantic.pharosscan.xyz/tx/0xb481626fa015b98ea6767cb83c48b3d9d4f032ef41a34c8fd33a024979566f67
+Block:              34495655
+Status:             SUCCESS (0x1)
+Transaction type:   0x53 (native sponsored transaction)
+
+Sender (from):      0xAE78Ae7770437Fc890396C6883C1d85d3EdB8AE7  (Account A)
+Payer (sponsor):    0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356  (FaucetSponsor)
+To:                 0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356  (FaucetSponsor)
+Function:           currentPeriod()
+Value:              0 PHRS
+Nonce:              1
+
+Gas limit:          93,320
+Gas used:           60,527
+Gas price:          1 gwei
+Transaction fee:    0.000060527 PHRS
+Fee bearer:         FaucetSponsor (sponsor) via SponsorRegistry — NOT the sender
+
+Identity preservation:
+  from field        = 0xAE78Ae7770437Fc890396C6883C1d85d3EdB8AE7
+  payer field       = 0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356
+  The sender initiated and signed the transaction; the sponsor paid gas.
+
+Sender balance before:  0.069979 PHRS
+Sender balance after:   0.069979 PHRS
+Sender delta:           0 wei (0 PHRS)
+
+FaucetSponsor daily allowance before:  0.01 PHRS
+FaucetSponsor daily allowance after:   0.00990668 PHRS
+Quota event: txCount=1, upfrontReserved=0.00009332 PHRS, remaining=0.00990668 PHRS
+
+SponsorRegistry locked balance before: 999.960664092 PHRS
+SponsorRegistry locked balance after:  999.960603565 PHRS
+
+Conclusion:
+  A valid sponsored transaction was included and succeeded. The sender's balance
+  did not change. FaucetSponsor paid the gas, and the original sender is preserved
+  in the from field.

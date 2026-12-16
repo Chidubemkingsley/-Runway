@@ -1,0 +1,209 @@
+{
+  "label": "C zero-quota identity spoof: run(1) with A encoded in payerData",
+  "generatedAt": "2026-12-12T14:48:48.108Z",
+  "network": {
+    "name": "Pharos Atlantic Testnet",
+    "chainId": "688689",
+    "blockNumber": "34499653",
+    "blockHash": "0xdaf4e38766fd1ddd5a430015092b491c972e38923f0bfd2757daa90d6a8a4350",
+    "baseFeePerGas": "1000000000",
+    "networkGasPrice": "10000000000",
+    "blockGasLimit": "1000000000"
+  },
+  "sender": {
+    "address": "0x5B26BD0FFe9674E6434B97aC7361E41Ab2a6f633",
+    "balanceWei": "119979000000000000",
+    "balancePhrs": "0.119979",
+    "nonce": "1",
+    "latestNonce": "1",
+    "activated": true,
+    "slot": "C"
+  },
+  "sponsor": {
+    "address": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+    "kind": "challenge",
+    "state": {
+      "kind": "challenge",
+      "address": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+      "registry": {
+        "address": "0x6971878D08a820dCd2ac83a879752788aDE4F6C5",
+        "lockedWei": "409994313693000000000",
+        "maxGasPriceWei": "20000000000",
+        "withdrawalAmountWei": "0",
+        "withdrawalReadyBlock": "0",
+        "withdrawDelayBlocks": "256",
+        "paused": false,
+        "exiting": false
+      },
+      "paused": false,
+      "allowedTarget": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+      "allowedSelector": "0xa444f5e9",
+      "maxGasLimitPerTx": "300000",
+      "remainingWei": "0",
+      "granted": false,
+      "allowanceWei": null,
+      "periodId": null,
+      "periodSeconds": null,
+      "targetedAllowed": null,
+      "lockedBalanceWei": "409994313693000000000",
+      "vault": {
+        "lockedWei": "409994313693000000000",
+        "maxGasPriceWei": "20000000000",
+        "pendingExitWei": "0",
+        "exitReadyBlock": "0"
+      }
+    },
+    "preview": {
+      "sponsor": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+      "approved": false,
+      "decision": "InsufficientBudget",
+      "reserveWei": "150000000000000",
+      "remainingWei": "0",
+      "source": "checkPayment",
+      "mismatch": false,
+      "checkPayment": {
+        "decisionIndex": 9,
+        "decision": "InsufficientBudget",
+        "approved": false,
+        "reserveWei": "150000000000000",
+        "remainingWei": "0"
+      },
+      "checkPaymentError": null,
+      "willPay": {
+        "returned": true,
+        "approved": false,
+        "raw": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "willPayError": null
+    },
+    "reserveWei": "150000000000000",
+    "reservePhrs": "0.00015",
+    "availableWei": "0",
+    "availablePhrs": "0.0",
+    "runwayCalls": "0"
+  },
+  "call": {
+    "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+    "value": "0",
+    "data": "0xa444f5e90000000000000000000000000000000000000000000000000000000000000001",
+    "selector": "0xa444f5e9",
+    "payerData": "0x000000000000000000000000ae78ae7770437fc890396c6883c1d85d3edb8ae70000000000000000000000000000000000000000000000000000000000000001",
+    "paymentContext": {
+      "chainId": "688689",
+      "sender": "0x5B26BD0FFe9674E6434B97aC7361E41Ab2a6f633",
+      "nonce": "1",
+      "gasLimit": "150000",
+      "maxFeePerGas": "1000000000",
+      "effectivePriorityFeePerGas": "0",
+      "calls": [
+        {
+          "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+          "value": "0",
+          "data": "0xa444f5e90000000000000000000000000000000000000000000000000000000000000001",
+          "selector": "0xa444f5e9"
+        }
+      ],
+      "payerData": "0x000000000000000000000000ae78ae7770437fc890396c6883c1d85d3edb8ae70000000000000000000000000000000000000000000000000000000000000001"
+    }
+  },
+  "gas": {
+    "estimatedGas": null,
+    "gasLimit": "150000",
+    "source": "explicit",
+    "ceilingWei": "300000",
+    "bufferBps": 12000,
+    "estimationError": null,
+    "estimationRevert": null
+  },
+  "fee": {
+    "baseFeePerGas": "1000000000",
+    "networkGasPrice": "10000000000",
+    "maxFeePerGas": "1000000000",
+    "maxPriorityFeePerGas": "0",
+    "maxFeeGwei": "1.0",
+    "source": "base-fee"
+  },
+  "target": {
+    "wouldRevert": false,
+    "wouldSucceedPlain": true,
+    "plainResult": "0x0000000000000000000000000000000000000000000000000000000000000001",
+    "revert": null,
+    "revertData": null,
+    "plainError": null,
+    "sponsoredWouldSucceed": false,
+    "sponsoredResult": null,
+    "sponsoredError": {
+      "code": 3,
+      "message": "execution reverted: ",
+      "data": "0x",
+      "revert": null,
+      "revertData": null
+    },
+    "sponsorApproved": false,
+    "note": null
+  },
+  "risk": "BLOCK",
+  "safeToSend": false,
+  "blockers": [
+    {
+      "code": "INSUFFICIENT_BUDGET",
+      "message": "The upfront reserve 0.00015 PHRS exceeds the remaining budget 0.0 PHRS.",
+      "detail": null
+    },
+    {
+      "code": "NOT_GRANTED",
+      "message": "This account has never been granted a ChallengeSponsor budget.",
+      "detail": null
+    },
+    {
+      "code": "SPONSOR_DECLINED",
+      "message": "Sponsor preview says InsufficientBudget. The transaction would be included with status 0x0 and the sender would pay gas.",
+      "detail": {
+        "sponsor": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+        "approved": false,
+        "decision": "InsufficientBudget",
+        "reserveWei": "150000000000000",
+        "remainingWei": "0",
+        "source": "checkPayment",
+        "mismatch": false,
+        "checkPayment": {
+          "decisionIndex": 9,
+          "decision": "InsufficientBudget",
+          "approved": false,
+          "reserveWei": "150000000000000",
+          "remainingWei": "0"
+        },
+        "checkPaymentError": null,
+        "willPay": {
+          "returned": true,
+          "approved": false,
+          "raw": "0x0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "willPayError": null
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "code": "GAS_PRICE_ORACLE_HIGH",
+      "message": "eth_gasPrice reports 10.0 gwei while the block base fee is 1.0 gwei. Runway uses the base fee to keep the upfront reservation small; the tx may wait if the base fee rises."
+    },
+    {
+      "code": "LOW_RUNWAY",
+      "message": "Only 0 full-size call(s) fit in the remaining budget at this gasLimit and maxFee.",
+      "detail": null
+    }
+  ],
+  "recommendation": {
+    "nonce": "1",
+    "gasLimit": "150000",
+    "maxFeePerGas": "1000000000",
+    "maxPriorityFeePerGas": "0",
+    "payer": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+    "payerData": "0x000000000000000000000000ae78ae7770437fc890396c6883c1d85d3edb8ae70000000000000000000000000000000000000000000000000000000000000001"
+  },
+  "wallet": {
+    "provider": null,
+    "address": "0x5B26BD0FFe9674E6434B97aC7361E41Ab2a6f633"
+  }
+}

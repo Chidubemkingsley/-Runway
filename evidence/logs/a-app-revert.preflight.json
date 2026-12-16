@@ -1,0 +1,255 @@
+{
+  "label": "A approved application revert: run(0) -> ZeroInput(), sponsor pays",
+  "generatedAt": "2026-12-12T14:47:53.152Z",
+  "network": {
+    "name": "Pharos Atlantic Testnet",
+    "chainId": "688689",
+    "blockNumber": "34499603",
+    "blockHash": "0xf00813fc2a58a857fa0265b4d68919a903c37be8711f9769ffb7247812513403",
+    "baseFeePerGas": "1000000000",
+    "networkGasPrice": "10000000000",
+    "blockGasLimit": "1000000000"
+  },
+  "sender": {
+    "address": "0xAE78Ae7770437Fc890396C6883C1d85d3EdB8AE7",
+    "balanceWei": "119947930000000000",
+    "balancePhrs": "0.11994793",
+    "nonce": "4",
+    "latestNonce": "4",
+    "activated": true,
+    "slot": "A"
+  },
+  "sponsor": {
+    "address": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+    "kind": "challenge",
+    "state": {
+      "kind": "challenge",
+      "address": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+      "registry": {
+        "address": "0x6971878D08a820dCd2ac83a879752788aDE4F6C5",
+        "lockedWei": "409994347926000000000",
+        "maxGasPriceWei": "20000000000",
+        "withdrawalAmountWei": "0",
+        "withdrawalReadyBlock": "0",
+        "withdrawDelayBlocks": "256",
+        "paused": false,
+        "exiting": false
+      },
+      "paused": false,
+      "allowedTarget": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+      "allowedSelector": "0xa444f5e9",
+      "maxGasLimitPerTx": "300000",
+      "remainingWei": "20000000000000000",
+      "granted": true,
+      "allowanceWei": null,
+      "periodId": null,
+      "periodSeconds": null,
+      "targetedAllowed": null,
+      "lockedBalanceWei": "409994347926000000000",
+      "vault": {
+        "lockedWei": "409994347926000000000",
+        "maxGasPriceWei": "20000000000",
+        "pendingExitWei": "0",
+        "exitReadyBlock": "0"
+      }
+    },
+    "preview": {
+      "sponsor": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+      "approved": true,
+      "decision": "Approved",
+      "reserveWei": "150000000000000",
+      "remainingWei": "20000000000000000",
+      "source": "checkPayment",
+      "mismatch": false,
+      "checkPayment": {
+        "decisionIndex": 0,
+        "decision": "Approved",
+        "approved": true,
+        "reserveWei": "150000000000000",
+        "remainingWei": "20000000000000000"
+      },
+      "checkPaymentError": null,
+      "willPay": {
+        "returned": true,
+        "approved": true,
+        "raw": "0x0000000000000000000000000000000000000000000000000000000000000001"
+      },
+      "willPayError": null
+    },
+    "reserveWei": "150000000000000",
+    "reservePhrs": "0.00015",
+    "availableWei": "20000000000000000",
+    "availablePhrs": "0.02",
+    "runwayCalls": "133"
+  },
+  "call": {
+    "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+    "value": "0",
+    "data": "0xa444f5e90000000000000000000000000000000000000000000000000000000000000000",
+    "selector": "0xa444f5e9",
+    "payerData": "0x",
+    "paymentContext": {
+      "chainId": "688689",
+      "sender": "0xAE78Ae7770437Fc890396C6883C1d85d3EdB8AE7",
+      "nonce": "4",
+      "gasLimit": "150000",
+      "maxFeePerGas": "1000000000",
+      "effectivePriorityFeePerGas": "0",
+      "calls": [
+        {
+          "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+          "value": "0",
+          "data": "0xa444f5e90000000000000000000000000000000000000000000000000000000000000000",
+          "selector": "0xa444f5e9"
+        }
+      ],
+      "payerData": "0x"
+    }
+  },
+  "gas": {
+    "estimatedGas": null,
+    "gasLimit": "150000",
+    "source": "explicit",
+    "ceilingWei": "300000",
+    "bufferBps": 12000,
+    "estimationError": null,
+    "estimationRevert": null
+  },
+  "fee": {
+    "baseFeePerGas": "1000000000",
+    "networkGasPrice": "10000000000",
+    "maxFeePerGas": "1000000000",
+    "maxPriorityFeePerGas": "0",
+    "maxFeeGwei": "1.0",
+    "source": "base-fee"
+  },
+  "target": {
+    "wouldRevert": true,
+    "wouldSucceedPlain": false,
+    "plainResult": null,
+    "revert": {
+      "name": "ZeroInput",
+      "signature": "ZeroInput()",
+      "args": [],
+      "selector": "0xaf458c07",
+      "raw": "0xaf458c07"
+    },
+    "revertData": "0xaf458c07",
+    "plainError": {
+      "code": 3,
+      "message": "execution reverted: ",
+      "data": "0xaf458c07",
+      "revert": {
+        "name": "ZeroInput",
+        "signature": "ZeroInput()",
+        "args": [],
+        "selector": "0xaf458c07",
+        "raw": "0xaf458c07"
+      },
+      "revertData": "0xaf458c07"
+    },
+    "sponsoredWouldSucceed": false,
+    "sponsoredResult": null,
+    "sponsoredError": {
+      "code": 3,
+      "message": "execution reverted: ",
+      "data": "0xaf458c07",
+      "revert": {
+        "name": "ZeroInput",
+        "signature": "ZeroInput()",
+        "args": [],
+        "selector": "0xaf458c07",
+        "raw": "0xaf458c07"
+      },
+      "revertData": "0xaf458c07"
+    },
+    "sponsorApproved": true,
+    "note": null
+  },
+  "risk": "BLOCK",
+  "safeToSend": false,
+  "blockers": [
+    {
+      "code": "TARGET_REVERT",
+      "message": "The target call would revert with ZeroInput. An approved revert still consumes sponsor quota and the sponsor pays.",
+      "detail": {
+        "wouldRevert": true,
+        "wouldSucceedPlain": false,
+        "plainResult": null,
+        "revert": {
+          "name": "ZeroInput",
+          "signature": "ZeroInput()",
+          "args": [],
+          "selector": "0xaf458c07",
+          "raw": "0xaf458c07"
+        },
+        "revertData": "0xaf458c07",
+        "plainError": {
+          "code": 3,
+          "message": "execution reverted: ",
+          "data": "0xaf458c07",
+          "revert": {
+            "name": "ZeroInput",
+            "signature": "ZeroInput()",
+            "args": [],
+            "selector": "0xaf458c07",
+            "raw": "0xaf458c07"
+          },
+          "revertData": "0xaf458c07"
+        },
+        "sponsoredWouldSucceed": false,
+        "sponsoredResult": null,
+        "sponsoredError": {
+          "code": 3,
+          "message": "execution reverted: ",
+          "data": "0xaf458c07",
+          "revert": {
+            "name": "ZeroInput",
+            "signature": "ZeroInput()",
+            "args": [],
+            "selector": "0xaf458c07",
+            "raw": "0xaf458c07"
+          },
+          "revertData": "0xaf458c07"
+        },
+        "sponsorApproved": true,
+        "note": null
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "code": "GAS_PRICE_ORACLE_HIGH",
+      "message": "eth_gasPrice reports 10.0 gwei while the block base fee is 1.0 gwei. Runway uses the base fee to keep the upfront reservation small; the tx may wait if the base fee rises."
+    },
+    {
+      "code": "SPONSORED_SIMULATION_FAILED",
+      "message": "The full sponsored eth_call failed: execution reverted: . The plain target call also failed.",
+      "detail": {
+        "code": 3,
+        "message": "execution reverted: ",
+        "data": "0xaf458c07",
+        "revert": {
+          "name": "ZeroInput",
+          "signature": "ZeroInput()",
+          "args": [],
+          "selector": "0xaf458c07",
+          "raw": "0xaf458c07"
+        },
+        "revertData": "0xaf458c07"
+      }
+    }
+  ],
+  "recommendation": {
+    "nonce": "4",
+    "gasLimit": "150000",
+    "maxFeePerGas": "1000000000",
+    "maxPriorityFeePerGas": "0",
+    "payer": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+    "payerData": "0x"
+  },
+  "wallet": {
+    "provider": null,
+    "address": "0xAE78Ae7770437Fc890396C6883C1d85d3EdB8AE7"
+  }
+}

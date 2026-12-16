@@ -1,0 +1,58 @@
+{
+  "capturedAt": "2026-12-16T10:29:53.134Z",
+  "blockNumber": "34775372",
+  "accounts": {
+    "A": {
+      "address": "0xAE78Ae7770437Fc890396C6883C1d85d3EdB8AE7",
+      "balanceWei": "119919612000000000",
+      "balancePhrs": "0.119919612",
+      "latestNonce": "6",
+      "pendingNonce": "6",
+      "activated": true
+    },
+    "B": {
+      "address": "0x8dc7557d044A94c75Fa1Bc1d9216494E56902375",
+      "balanceWei": "119979000000000000",
+      "balancePhrs": "0.119979",
+      "latestNonce": "2",
+      "pendingNonce": "2",
+      "activated": true
+    },
+    "C": {
+      "address": "0x5B26BD0FFe9674E6434B97aC7361E41Ab2a6f633",
+      "balanceWei": "119949880000000000",
+      "balancePhrs": "0.11994988",
+      "latestNonce": "2",
+      "pendingNonce": "2",
+      "activated": true
+    }
+  },
+  "challengeBudgets": {
+    "A": {
+      "address": "0xAE78Ae7770437Fc890396C6883C1d85d3EdB8AE7",
+      "granted": true,
+      "remainingWei": "19850000000000000",
+      "remainingPhrs": "0.01985"
+    },
+    "B": {
+      "address": "0x8dc7557d044A94c75Fa1Bc1d9216494E56902375",
+      "granted": true,
+      "remainingWei": "9946523000000000",
+      "remainingPhrs": "0.009946523"
+    },
+    "C": {
+      "address": "0x5B26BD0FFe9674E6434B97aC7361E41Ab2a6f633",
+      "granted": false,
+      "remainingWei": "0",
+      "remainingPhrs": "0.0"
+    }
+  },
+  "registry": {
+    "address": "0x6971878D08a820dCd2ac83a879752788aDE4F6C5",
+    "lockedWei": "409989209940000000000",
+    "lockedPhrs": "409.98920994",
+    "maxGasPriceWei": "20000000000",
+    "withdrawalAmountWei": "0",
+    "paused": false
+  }
+}
